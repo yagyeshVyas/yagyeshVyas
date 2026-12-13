@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 296" width="490" height="296" role="img" aria-label="personalforge: 96 stars. Build your own offline AI from any documents. Free. No coding. LoRA fine-tuning + RAG + GGUF export.">
-  <title>personalforge: 96 stars. Build your own offline AI from any documents. Free. No coding. LoRA fine-tuning + RAG + GGUF export.</title><style>.mo{display:none!important}*{animation:none!important}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 296" width="490" height="296" role="img" aria-label="personalforge: 97 stars. Build your own offline AI from any documents. Free. No coding. LoRA fine-tuning + RAG + GGUF export.">
+  <title>personalforge: 97 stars. Build your own offline AI from any documents. Free. No coding. LoRA fine-tuning + RAG + GGUF export.</title><style>.mo{display:none!important}*{animation:none!important}</style>
   <style>
   .mflag0{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
   .sflag0{font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
@@ -54,7 +54,7 @@
     </style>
     <circle cx="430" cy="96" r="150" fill="url(#flag0-glow)"/>
     <text x="32" y="112" class="sflag0" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#E9EFF8">personalforge</text>
-    <text x="458" y="118" class="mflag0" font-size="46" font-weight="700" letter-spacing="-2" fill="#E9EFF8" text-anchor="end">96</text>
+    <text x="458" y="118" class="mflag0" font-size="46" font-weight="700" letter-spacing="-2" fill="#E9EFF8" text-anchor="end">97</text>
     <text x="458" y="140" class="mflag0" font-size="8.5" letter-spacing="1.8" fill="#F5C778" text-anchor="end">★ STARS</text>
     <text x="32" y="152" class="sflag0" font-size="11.5" fill="#9BA9BE">Fine-tune any open model on your own documents.</text><text x="32" y="168" class="sflag0" font-size="11.5" fill="#9BA9BE">LoRA + RAG + GGUF export, no coding, entirely offline.</text>
     <g>
