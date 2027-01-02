@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" role="img" aria-label="Repository constellation: personalforge with 98 stars, linkedin-scraper with 25 stars, VibeGuard with 8 stars, chromex with 5 stars, AI-Career-Suite with 2 stars, glance-ai with 1 stars, retrogame-boy with 1 stars, yagyeshVyas with 1 stars, ai-job-search-jobcore with 0 stars.">
-  <title>Repository constellation: personalforge with 98 stars, linkedin-scraper with 25 stars, VibeGuard with 8 stars, chromex with 5 stars, AI-Career-Suite with 2 stars, glance-ai with 1 stars, retrogame-boy with 1 stars, yagyeshVyas with 1 stars, ai-job-search-jobcore with 0 stars.</title><style>.mo{display:none!important}*{animation:none!important}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" role="img" aria-label="Repository constellation: personalforge with 98 stars, linkedin-scraper with 25 stars, VibeGuard with 8 stars, chromex with 5 stars, AI-Career-Suite with 2 stars, retrogame-boy with 1 stars, yagyeshVyas with 1 stars, ai-job-search-jobcore with 0 stars.">
+  <title>Repository constellation: personalforge with 98 stars, linkedin-scraper with 25 stars, VibeGuard with 8 stars, chromex with 5 stars, AI-Career-Suite with 2 stars, retrogame-boy with 1 stars, yagyeshVyas with 1 stars, ai-job-search-jobcore with 0 stars.</title><style>.mo{display:none!important}*{animation:none!important}</style>
   <style>
   .mconstellation{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
   .sconstellation{font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
@@ -33,7 +33,7 @@
     
     <text x="30" y="45" class="mconstellation" font-size="10" letter-spacing="1.6" fill="#4EF0C0">03</text>
     <text x="58.4" y="45" class="mconstellation" font-size="10.5" letter-spacing="3.4" fill="#9BA9BE">CONSTELLATION</text>
-    <text x="970" y="45" class="mconstellation" font-size="9.5" letter-spacing="1.2" fill="#6C7C93" text-anchor="end">9 PUBLIC REPOS · SORTED BY STARS</text>
+    <text x="970" y="45" class="mconstellation" font-size="9.5" letter-spacing="1.2" fill="#6C7C93" text-anchor="end">8 PUBLIC REPOS · SORTED BY STARS</text>
     <line x1="30" y1="62" x2="970" y2="62" stroke="#17202F" stroke-width="1"/>
     <g clip-path="url(#constellation-rule)">
       <rect class="mo" x="-90" y="61.2" width="90" height="1.6" fill="url(#constellation-ruleG)">
@@ -58,9 +58,8 @@
     </path><path class="constel-edge" d="M 500 262 Q 603.0 220.0 706 150" fill="none" stroke="#F5C778" stroke-width="1.1" stroke-dasharray="2 6" opacity="0.55">
     </path><path class="" d="M 500 262 Q 594.0 296.0 688 366" fill="none" stroke="#243349" stroke-width="0.8" stroke-dasharray="2 6" opacity="0.6">
     </path><path class="" d="M 500 262 Q 330.0 261.0 160 232" fill="none" stroke="#243349" stroke-width="0.8" stroke-dasharray="2 6" opacity="0.6">
-    </path><path class="" d="M 500 262 Q 484.0 312.0 468 398" fill="none" stroke="#243349" stroke-width="0.8" stroke-dasharray="2 6" opacity="0.6">
-    </path><path class="" d="M 500 262 Q 388.0 320.0 276 350" fill="none" stroke="#243349" stroke-width="0.8" stroke-dasharray="2 6" opacity="0.6">
-    </path><path class="" d="M 500 262 Q 527.8 176.5 555.5059389944265 127.017314055598" fill="none" stroke="#243349" stroke-width="0.8" stroke-dasharray="2 6" opacity="0.6">
+    </path><path class="" d="M 500 262 Q 388.0 288.0 276 350" fill="none" stroke="#243349" stroke-width="0.8" stroke-dasharray="2 6" opacity="0.6">
+    </path><path class="" d="M 500 262 Q 403.4 312.5 306.8849055588702 334.90156506021793" fill="none" stroke="#243349" stroke-width="0.8" stroke-dasharray="2 6" opacity="0.6">
     </path>
     
       <g>
@@ -115,15 +114,6 @@
         <text x="183.4648232278141" y="246" class="mconstellation" font-size="8.5" letter-spacing="0.6" fill="#F5C778">★ 2</text>
       </g>
       <g>
-        <circle cx="468" cy="398" r="22.45" fill="#7D97BC" opacity="0.05"/>
-        
-        <circle cx="468" cy="398" r="8.45" fill="#081019" stroke="#7D97BC" stroke-width="1" opacity="0.98"/>
-        <circle cx="468" cy="398" r="1.8" fill="#7D97BC"/>
-        
-        <text x="468" y="428.45" class="mconstellation" font-size="10.5" fill="#E9EFF8" text-anchor="middle">glance-ai</text>
-        <text x="468" y="441.45" class="mconstellation" font-size="8.5" fill="#F5C778" text-anchor="middle">★ 1</text>
-      </g>
-      <g>
         <circle cx="276" cy="350" r="22.45" fill="#7D97BC" opacity="0.05"/>
         
         <circle cx="276" cy="350" r="8.45" fill="#081019" stroke="#7D97BC" stroke-width="1" opacity="0.98"/>
@@ -133,13 +123,13 @@
         <text x="253.55" y="364" class="mconstellation" font-size="8.5" letter-spacing="0.6" fill="#F5C778" text-anchor="end">★ 1</text>
       </g>
       <g>
-        <circle cx="555.5059389944265" cy="127.017314055598" r="20" fill="#7D97BC" opacity="0.05"/>
+        <circle cx="306.8849055588702" cy="334.90156506021793" r="20" fill="#7D97BC" opacity="0.05"/>
         
-        <circle cx="555.5059389944265" cy="127.017314055598" r="6" fill="#081019" stroke="#7D97BC" stroke-width="1" opacity="0.98"/>
-        <circle cx="555.5059389944265" cy="127.017314055598" r="1.8" fill="#7D97BC"/>
+        <circle cx="306.8849055588702" cy="334.90156506021793" r="6" fill="#081019" stroke="#7D97BC" stroke-width="1" opacity="0.98"/>
+        <circle cx="306.8849055588702" cy="334.90156506021793" r="1.8" fill="#7D97BC"/>
         
-        <text x="575.5059389944265" y="127.017314055598" class="mconstellation" font-size="10.5" fill="#E9EFF8">ai-job-search-jobcore</text>
-        <text x="575.5059389944265" y="141.017314055598" class="mconstellation" font-size="8.5" letter-spacing="0.6" fill="#F5C778">★ 0</text>
+        <text x="286.8849055588702" y="334.90156506021793" class="mconstellation" font-size="10.5" fill="#E9EFF8" text-anchor="end">ai-job-search-jobcore</text>
+        <text x="286.8849055588702" y="348.90156506021793" class="mconstellation" font-size="8.5" letter-spacing="0.6" fill="#F5C778" text-anchor="end">★ 0</text>
       </g>
     <g>
       <circle class="mo" cx="500" cy="262" r="46" fill="none" stroke="#4EF0C0" stroke-width="1" opacity="0">
@@ -161,7 +151,7 @@
     <line x1="56" y1="452" x2="944" y2="452" stroke="#17202F" stroke-width="1"/>
     <text x="56" y="474" class="mconstellation" font-size="8" letter-spacing="1.5" fill="#425167">NODE AREA ∝ STARS</text>
     <text x="500" y="474" class="mconstellation" font-size="8" letter-spacing="1.5" fill="#4EF0C0" text-anchor="middle">↗ OPEN INTERACTIVE</text>
-    <text x="944" y="474" class="mconstellation" font-size="8" letter-spacing="1.5" fill="#6C7C93" text-anchor="end">★ 141 ACROSS 9 REPOS</text>
+    <text x="944" y="474" class="mconstellation" font-size="8" letter-spacing="1.5" fill="#6C7C93" text-anchor="end">★ 140 ACROSS 8 REPOS</text>
   </g>
   <rect x="0.75" y="0.75" width="998.5" height="498.5" rx="17.25" fill="none" stroke="#17202F" stroke-width="1.5"/>
   <g stroke="#243349" stroke-width="1" opacity="0.75">
